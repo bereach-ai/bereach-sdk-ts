@@ -1,0 +1,23 @@
+# SaveCommentDraftSpent
+
+What this call spent, in money.
+
+## Example Usage
+
+```typescript
+import { SaveCommentDraftSpent } from "bereach/models/operations";
+
+let value: SaveCommentDraftSpent = {
+  amount: 1473.61,
+  currency: "EUR",
+  text: "<value>",
+};
+```
+
+## Fields
+
+| Field                                                                                         | Type                                                                                          | Required                                                                                      | Description                                                                                   |
+| --------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
+| `amount`                                                                                      | *number*                                                                                      | :heavy_check_mark:                                                                            | The money spent.                                                                              |
+| `currency`                                                                                    | [operations.SaveCommentDraftCurrency](../../models/operations/save-comment-draft-currency.md) | :heavy_check_mark:                                                                            | N/A                                                                                           |
+| `text`                                                                                        | *string*                                                                                      | :heavy_check_mark:                                                                            | The amount as a person reads it, with its currency.                                           |

@@ -1,20 +1,20 @@
-speakeasyVersion: 1.761.1
+speakeasyVersion: 1.814.7
 sources:
     BeReach API:
         sourceNamespace: be-reach-api
-        sourceRevisionDigest: sha256:1f27f26a3cc9d84ed8d6179bb2a30030b890a118f3a1c4142d6cfa7eeb35aa10
-        sourceBlobDigest: sha256:bd1b77b571bae95fd7da9c1b08bc1e12f52745b034513b0a1dee396430a57f74
+        sourceRevisionDigest: sha256:d7f365a5be0cffa069ee1cf340e4888824e7e9db2371a2f8fe38a30d4a0c7f70
+        sourceBlobDigest: sha256:6a4c8f5d2af374b2d9c568b584bfdb8bb5e7c471ae083f2be6e5c94be1187487
         tags:
             - latest
-            - 1.5.0
+            - 3.5.1
 targets:
     bereach:
         source: BeReach API
         sourceNamespace: be-reach-api
-        sourceRevisionDigest: sha256:1f27f26a3cc9d84ed8d6179bb2a30030b890a118f3a1c4142d6cfa7eeb35aa10
-        sourceBlobDigest: sha256:bd1b77b571bae95fd7da9c1b08bc1e12f52745b034513b0a1dee396430a57f74
+        sourceRevisionDigest: sha256:d7f365a5be0cffa069ee1cf340e4888824e7e9db2371a2f8fe38a30d4a0c7f70
+        sourceBlobDigest: sha256:6a4c8f5d2af374b2d9c568b584bfdb8bb5e7c471ae083f2be6e5c94be1187487
         codeSamplesNamespace: be-reach-api-typescript-code-samples
-        codeSamplesRevisionDigest: sha256:02e6e43fd2367d42b6426124485575d787800f8fc3773cfd6c024fafba40acdc
+        codeSamplesRevisionDigest: sha256:6b388dbadac54e7d871788133ffa87106204099655e8ddcb0175622304069e7f
 workflow:
     workflowVersion: 1.0.0
     speakeasyVersion: latest
