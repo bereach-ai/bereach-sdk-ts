@@ -1,0 +1,20 @@
+# WithdrawInvitationRequestBody
+
+## Example Usage
+
+```typescript
+import { WithdrawInvitationRequestBody } from "bereach/models/operations";
+
+let value: WithdrawInvitationRequestBody = {};
+```
+
+## Fields
+
+| Field                                                                                                                | Type                                                                                                                 | Required                                                                                                             | Description                                                                                                          |
+| -------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- |
+| `invitationId`                                                                                                       | *string*                                                                                                             | :heavy_minus_sign:                                                                                                   | One invitation to withdraw: invitationId or invitationUrn from the sent invitations list. Leave out with invitations |
+| `profileUrn`                                                                                                         | *string*                                                                                                             | :heavy_minus_sign:                                                                                                   | toMember.profileUrn of the same entry. With publicIdentifier, firstName and lastName it saves reading the list again |
+| `publicIdentifier`                                                                                                   | *string*                                                                                                             | :heavy_minus_sign:                                                                                                   | toMember.publicIdentifier of the same entry                                                                          |
+| `firstName`                                                                                                          | *string*                                                                                                             | :heavy_minus_sign:                                                                                                   | targetFirstName of the same entry                                                                                    |
+| `lastName`                                                                                                           | *string*                                                                                                             | :heavy_minus_sign:                                                                                                   | targetLastName of the same entry                                                                                     |
+| `invitations`                                                                                                        | [operations.WithdrawInvitationInvitation](../../models/operations/withdraw-invitation-invitation.md)[]               | :heavy_minus_sign:                                                                                                   | Several invitations in one call, 10 at most, each with the fields of its entry in the sent list                      |

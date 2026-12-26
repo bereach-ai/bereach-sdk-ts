@@ -1,0 +1,21 @@
+# ListUpdateRequest
+
+## Example Usage
+
+```typescript
+import { ListUpdateRequest } from "bereach/models/operations";
+
+let value: ListUpdateRequest = {
+  list: "<value>",
+};
+```
+
+## Fields
+
+| Field                                                                                                                                          | Type                                                                                                                                           | Required                                                                                                                                       | Description                                                                                                                                    |
+| ---------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
+| `list`                                                                                                                                         | *string*                                                                                                                                       | :heavy_check_mark:                                                                                                                             | The list to change, by its name or id.                                                                                                         |
+| `rename`                                                                                                                                       | *string*                                                                                                                                       | :heavy_minus_sign:                                                                                                                             | Its new name.                                                                                                                                  |
+| `archive`                                                                                                                                      | *boolean*                                                                                                                                      | :heavy_minus_sign:                                                                                                                             | True archives the list; false brings an archived list back.                                                                                    |
+| `confirm`                                                                                                                                      | *boolean*                                                                                                                                      | :heavy_minus_sign:                                                                                                                             | Archive even though it stops outreach in line (code confirm_archive). Set it only after the user, told the counts in wouldStop, says to go on. |
+| `mergeInto`                                                                                                                                    | *string*                                                                                                                                       | :heavy_minus_sign:                                                                                                                             | Another list, by its name or id: this list's people join it, and this list, left with nobody, is archived.                                     |
