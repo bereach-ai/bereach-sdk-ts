@@ -1,0 +1,19 @@
+# InboxMessagesRequest
+
+## Example Usage
+
+```typescript
+import { InboxMessagesRequest } from "bereach/models/operations";
+
+let value: InboxMessagesRequest = {
+  conversationUrn: "<value>",
+};
+```
+
+## Fields
+
+| Field                                                                                                                                                                                  | Type                                                                                                                                                                                   | Required                                                                                                                                                                               | Description                                                                                                                                                                            |
+| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `conversationUrn`                                                                                                                                                                      | *string*                                                                                                                                                                               | :heavy_check_mark:                                                                                                                                                                     | Full conversation URN as returned by /chats/linkedin (e.g. 'urn:li:msg_conversation:(urn:li:fsd_profile:ACoAAXXX,2-YWUx...)')                                                          |
+| `deliveredAt`                                                                                                                                                                          | *number*                                                                                                                                                                               | :heavy_minus_sign:                                                                                                                                                                     | Timestamp (ms) of the oldest message from previous page: pass this to load older messages                                                                                              |
+| `account`                                                                                                                                                                              | *string*                                                                                                                                                                               | :heavy_minus_sign:                                                                                                                                                                     | Which of your own LinkedIn accounts acts or is read: its id from the account list, its LinkedIn profile address, or the handle in that address. Left out, the default account is used. |
